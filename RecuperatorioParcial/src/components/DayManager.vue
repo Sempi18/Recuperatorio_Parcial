@@ -34,8 +34,8 @@ function selectDay(id: number) {
         class="m-1 px-4 py-2 rounded border transition-colors"
         :class="
           day.selected
-            ? 'bg-purple-600 text-white border-purple-800'
-            : 'bg-gray-100 text-gray-700 border-gray-300 hover:bg-purple-100'
+             'bg-purple-600 text-white border-purple-800'
+            'bg-gray-100 text-gray-700 border-gray-300 hover:bg-purple-100'
         "
       >
         {{ day.name }}
